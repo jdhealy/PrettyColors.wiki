@@ -30,7 +30,3 @@ This table is by no means canonical, and is just the result of some short experi
 | Framed              | ·            | ·     |  `TBD`    |
 | Encircled           | ·            | ·     |  `TBD`    |
 | Overlined           | ·            | ·     |  `TBD`    |
-
-- - -
-
-`*` — iTe
