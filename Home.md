@@ -1,1 +1,1 @@
-# PrettyColors
+## [Terminal Support](https://github.com/jdhealy/PrettyColors/wiki/Terminal-Support)
