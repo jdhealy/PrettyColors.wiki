@@ -1,5 +1,3 @@
-# Terminal Support
-
 Support for Select Graphic Rendition parameters is sporadic across terminal implementations.
 
 This table is by no means canonical, and is just the result of some short experimentation…
